@@ -175,7 +175,7 @@ li {
     grid-row: 2/3;
     grid-column: 3/4;
     display: grid;
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: 1fr auto;
 }
 
 .announcements {
@@ -203,13 +203,12 @@ li {
 }
 
 .trending {
-    grid-template-rows: 2/3;
     background-color: white;
     border-radius: 8px;
     margin-left: 16px;
     margin-right: 16px;
     margin-top: 16px;
-    margin-bottom: 16px;
+
     display: grid;
     grid-template-rows: 1fr 1fr 1fr 1fr;
     width: 316px;
@@ -225,4 +224,18 @@ li {
 .upper-list i,
 .lower-list i {
     margin-right: 16px;
+}
+
+.full-project>p {
+    margin-left: 16px;
+}
+
+.full-announcements>p {
+    margin-left: 16px;
+    grid-row: 1/2;
+}
+
+.full-trending>p {
+    margin-left: 16px;
+    grid-row: 2/3;
 }
